@@ -291,7 +291,7 @@ def render(page: dict) -> str:
 <!-- FAQPage dient der Extrahierbarkeit; ein Google-Rich-Result wird nicht erwartet. -->
 <script defer src="https://cloud.umami.is/script.js" data-website-id="5196fd86-1829-472f-8cf3-c31d420aea9c" data-exclude-hash="true"></script></head>
 <body class="content-shell bg-navy-deep text-slate-400 min-h-screen">
-<header class="border-b border-navy-border"><div class="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between"><a href="/" class="flex items-center leading-none" aria-label="Promptomizer Startseite"><span class="text-xl font-bold text-white">Prompt</span><span class="text-xl font-bold text-brand-sky">omizer</span></a><a href="/app?intent=register" class="ui-btn ui-btn-primary text-sm">Kostenlos registrieren</a></div></header>
+<header class="border-b border-navy-border"><div class="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between"><a href="/app" class="flex items-center leading-none" aria-label="Promptomizer App"><span class="text-xl font-bold text-white">Prompt</span><span class="text-xl font-bold text-brand-sky">omizer</span></a><a href="/app?intent=register" class="ui-btn ui-btn-primary text-sm">Kostenlos starten</a></div></header>
 <main class="max-w-3xl mx-auto px-6 py-12 md:py-16">
 <nav class="content-breadcrumb mb-8" aria-label="Breadcrumb"><a href="/">Startseite</a><span>›</span><a href="/prompt-vorlagen">Prompt-Vorlagen</a><span>›</span><span aria-current="page">{html.escape(page["name"])}</span></nav>
 <section class="mb-14"><h1 class="text-3xl md:text-4xl font-bold text-white mb-5">{html.escape(page["h1"])}</h1>{p_tags(intro)}{entity_sentence}</section>
