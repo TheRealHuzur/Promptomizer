@@ -174,7 +174,7 @@ Bei der Registrierung erheben wir:
 - Zeitpunkt der Registrierung
 - Plan-Status (Free oder Pro)
 
-Bestätigungs- und Passwort-Reset-Mails werden über Supabase Auth abgewickelt. Zusätzlich erfolgt eine einmalige Willkommensmail über Brevo (siehe eigener Abschnitt unten). Alternativ zur Registrierung mit E-Mail-Adresse und Passwort ist optional eine Anmeldung mit Google möglich (siehe eigener Abschnitt unten).
+Bestätigungs- und Passwort-Reset-Mails werden über Supabase Auth abgewickelt und über Brevo versendet (siehe eigener Abschnitt unten). Alternativ zur Registrierung mit E-Mail-Adresse und Passwort ist optional eine Anmeldung mit Google möglich (siehe eigener Abschnitt unten).
 
 Die Verarbeitung erfolgt auf Grundlage von Art. 6 Abs. 1 lit. b DSGVO zur Vertragserfüllung. Diese Daten werden an Supabase als Auftragsverarbeiter übermittelt.
 
@@ -220,11 +220,11 @@ Anbieter für Nutzer im Europäischen Wirtschaftsraum ist grundsätzlich Google 
 
 Die Verarbeitung erfolgt auf Grundlage von Art. 6 Abs. 1 lit. b DSGVO. Weitere Informationen erhalten Sie in den Datenschutzinformationen von Google: https://policies.google.com/privacy
 
-### Versand von Willkommens- und Servicemails über Brevo
+### Versand von Servicemails über Brevo
 
 Für den Mailversand setzen wir Brevo ein. Anbieter ist die Brevo SAS, 106 Boulevard Haussmann, 75008 Paris, Frankreich.
 
-Brevo wird für die einmalige Willkommensmail nach der Registrierung und gegebenenfalls für technische Servicemails eingesetzt. Verarbeitet werden insbesondere E-Mail-Adresse, interne Nutzer-ID, verwendete Vorlage, Versandzeitpunkt, Zustellstatus und technische Fehlerdaten.
+Brevo wird für den Versand von Bestätigungs- und Passwort-Reset-Mails, für Widerrufsbenachrichtigungen und gegebenenfalls für weitere technische Servicemails eingesetzt. Verarbeitet werden insbesondere E-Mail-Adresse, interne Nutzer-ID, verwendete Vorlage, Versandzeitpunkt, Zustellstatus und technische Fehlerdaten.
 
 Es findet darüber kein Newsletter- oder Werbeversand statt, sofern keine separate Einwilligung eingeholt wird.
 
