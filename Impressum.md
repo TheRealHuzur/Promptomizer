@@ -3,7 +3,7 @@
 ## Anbieter
 
 Patrick Roßkothen
-Mercatorstraße 108
+Stresemannstraße 3
 47051 Duisburg
 
 ## Kontakt

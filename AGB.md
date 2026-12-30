@@ -1,6 +1,6 @@
 # Allgemeine Geschäftsbedingungen
 
-Stand: 16. Juli 2026
+Stand: 30. Dezember 2026
 
 ---
 
@@ -9,7 +9,7 @@ Stand: 16. Juli 2026
 Anbieter und Vertragspartner ist:
 
 Patrick Roßkothen, Freiberufler
-Mercatorstraße 108, 47051 Duisburg
+Stresemannstraße 3, 47051 Duisburg
 E-Mail: info@promptomizer.de
 Telefon: 0177 / 35 22 745
 
@@ -110,7 +110,7 @@ Der Anbieter kann den Vertrag aus wichtigem Grund fristlos kündigen, insbesonde
 
 Verbraucher haben das Recht, binnen 14 Tagen ohne Angabe von Gründen diesen Vertrag zu widerrufen. Die Widerrufsfrist beginnt mit dem Vertragsschluss.
 
-Um Ihr Widerrufsrecht auszuüben, müssen Sie uns (Patrick Roßkothen, Mercatorstraße 108, 47051 Duisburg, E-Mail: info@promptomizer.de) mittels einer eindeutigen Erklärung über Ihren Entschluss, diesen Vertrag zu widerrufen, informieren. Zur Wahrung der Widerrufsfrist reicht es aus, dass Sie die Mitteilung über die Ausübung des Widerrufsrechts vor Ablauf der Widerrufsfrist absenden.
+Um Ihr Widerrufsrecht auszuüben, müssen Sie uns (Patrick Roßkothen, Stresemannstraße 3, 47051 Duisburg, E-Mail: info@promptomizer.de) mittels einer eindeutigen Erklärung über Ihren Entschluss, diesen Vertrag zu widerrufen, informieren. Zur Wahrung der Widerrufsfrist reicht es aus, dass Sie die Mitteilung über die Ausübung des Widerrufsrechts vor Ablauf der Widerrufsfrist absenden.
 
 **Widerrufsfolgen**
 
@@ -124,7 +124,7 @@ Wenn Sie den Vertrag widerrufen wollen, füllen Sie bitte dieses Formular aus un
 
 ---
 
-*An: Patrick Roßkothen, Mercatorstraße 108, 47051 Duisburg, E-Mail: info@promptomizer.de*
+*An: Patrick Roßkothen, Stresemannstraße 3, 47051 Duisburg, E-Mail: info@promptomizer.de*
 
 *Hiermit widerrufe(n) ich/wir (\*) den von mir/uns (\*) abgeschlossenen Vertrag über die Bereitstellung des Pro-Plans auf Promptomizer.de*
 

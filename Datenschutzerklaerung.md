@@ -1,6 +1,6 @@
 # Datenschutzerklärung
 
-Stand: 9. November 2026
+Stand: 30. Dezember 2026
 
 ## 1. Datenschutz auf einen Blick
 
@@ -100,7 +100,7 @@ Die Verarbeitung erfolgt auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO (berechtig
 ### Verantwortliche Stelle
 
 Patrick Roßkothen
-Mercatorstraße 108
+Stresemannstraße 3
 47051 Duisburg
 E-Mail: info@promptomizer.de
 Telefon: 0177 / 35 22 745
