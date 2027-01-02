@@ -35,8 +35,6 @@
     <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="money-page.css">
 
-    <!-- Zentrales Enddatum des Pro-Einführungspreises, gleiche Quelle wie preise.html und app.html -->
-    <script src="intro-price.js"></script>
 
     <script type="application/ld+json">
     {
@@ -228,7 +226,7 @@
                     <div class="mp-cardfoot"><a class="mp-link" href="/app?intent=register">Kostenlos starten →</a></div>
                 </div>
                 <div class="mp-card">
-                    <div class="mp-plan-head"><h3>Pro</h3><span class="mp-badge">Einführungspreis</span></div>
+                    <div class="mp-plan-head"><h3>Pro</h3></div>
                     <div class="mp-price">3,99 € <span class="mp-price-suffix">pro Monat</span></div>
                     <p class="mp-price-alt">oder 39,99 € pro Jahr, zwei Monate geschenkt</p>
                     <p class="mp-fine mp-fine-tight">inkl. MwSt., jederzeit kündbar</p>
@@ -239,10 +237,9 @@
                         <li><i class="fa-solid fa-check" aria-hidden="true"></i><span>50 Einträge in der Historie</span></li>
                         <li><i class="fa-solid fa-check" aria-hidden="true"></i><span>Export und Backup deiner gesamten Bibliothek</span></li>
                     </ul>
-                    <div class="mp-cardfoot"><a href="/app?intent=checkout&amp;interval=year" class="ui-btn ui-btn-primary mp-btn">Einführungspreis sichern</a></div>
+                    <div class="mp-cardfoot"><a href="/app?intent=checkout&amp;interval=year" class="ui-btn ui-btn-primary mp-btn">Pro freischalten</a></div>
                 </div>
             </div>
-            <p class="mp-price-note">Der Einführungspreis gilt für Abschlüsse bis zum <span id="home-intro-price-end">1. November 2026</span>.</p>
             <p class="mp-price-more">Alle Details, Abrechnung und häufige Fragen findest du auf der <a class="mp-link" href="/preise">Preisseite →</a></p>
         </section>
 
@@ -330,15 +327,6 @@
                 nav.addEventListener('click', function (e) {
                     if (e.target.closest('a')) setOpen(false);
                 });
-            }
-
-            // Enddatum des Einführungspreises aus intro-price.js (Fallback: Text im Markup)
-            var end = document.getElementById('home-intro-price-end');
-            if (end && typeof INTRO_PRICE_END_DATE !== 'undefined') {
-                var d = new Date(INTRO_PRICE_END_DATE + 'T00:00:00');
-                if (!isNaN(d)) {
-                    end.textContent = d.toLocaleDateString('de-DE', { day: 'numeric', month: 'long', year: 'numeric' });
-                }
             }
         })();
     </script>

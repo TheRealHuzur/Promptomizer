@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Preise – Promptomizer</title>
-    <meta name="description" content="Vergleiche Promptomizer Free und Pro: Funktionen, Preise und Einführungspreis für frühe Nutzer.">
+    <meta name="description" content="Vergleiche Promptomizer Free und Pro: Funktionen und Preise im Überblick.">
     <meta name="theme-color" content="#020617">
     <link rel="canonical" href="https://www.promptomizer.de/preise">
 
@@ -14,13 +14,13 @@
     <meta property="og:locale" content="de_DE">
     <meta property="og:url" content="https://www.promptomizer.de/preise">
     <meta property="og:title" content="Preise – Promptomizer">
-    <meta property="og:description" content="Vergleiche Promptomizer Free und Pro: Funktionen, Preise und Einführungspreis für frühe Nutzer.">
+    <meta property="og:description" content="Vergleiche Promptomizer Free und Pro: Funktionen und Preise im Überblick.">
     <meta property="og:image" content="https://www.promptomizer.de/assets/og-image.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Preise – Promptomizer">
-    <meta name="twitter:description" content="Vergleiche Promptomizer Free und Pro: Funktionen, Preise und Einführungspreis für frühe Nutzer.">
+    <meta name="twitter:description" content="Vergleiche Promptomizer Free und Pro: Funktionen und Preise im Überblick.">
     <meta name="twitter:image" content="https://www.promptomizer.de/assets/og-image.png">
 
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
@@ -29,8 +29,6 @@
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
     <link rel="manifest" href="/manifest.json">
 
-    <!-- Zentrales Enddatum des Pro-Einführungspreises, auch von app.html genutzt -->
-    <script src="intro-price.js"></script>
 
     <link rel="stylesheet" href="vendor/tailwind/tailwind.css">
     <link rel="stylesheet" href="vendor/fontawesome/css/all.min.css">
@@ -107,22 +105,6 @@
                     },
                     {
                         "@type": "Question",
-                        "name": "Was bedeutet Einführungspreis?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Der Preis von 3,99 € pro Monat beziehungsweise 39,99 € pro Jahr gilt nur während der Einführungsphase. Danach kostet Promptomizer Pro für neue Abonnenten 4,99 € pro Monat."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Behalte ich meinen Einführungspreis?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Ja. Wenn du während der Einführungsphase abschließt, behältst du deinen Preis, solange dein Abonnement ohne Unterbrechung aktiv bleibt."
-                        }
-                    },
-                    {
-                        "@type": "Question",
                         "name": "Was passiert bei einer Kündigung?",
                         "acceptedAnswer": {
                             "@type": "Answer",
@@ -168,9 +150,8 @@
         <div class="text-center max-w-2xl mx-auto mb-12">
             <h1 class="text-3xl md:text-4xl font-bold text-white mb-4">Wähle den passenden Plan</h1>
             <p class="text-slate-400 text-base md:text-lg">
-                Starte kostenlos oder sichere dir Promptomizer Pro zum Einführungspreis.
+                Starte kostenlos oder sichere dir Promptomizer Pro.
             </p>
-            <p id="pricing-early-user-hint" class="text-slate-500 text-sm mt-3"></p>
         </div>
 
         <!-- Tarifkarten -->
@@ -218,11 +199,7 @@
 
             <!-- PRO -->
             <div class="relative rounded-xl border-2 border-brand-sky bg-slate-800/40 p-6 md:p-8 flex flex-col shadow-glow">
-                <span class="absolute -top-3 left-6 text-[10px] font-bold uppercase tracking-wider bg-brand-sky text-navy-deep rounded px-2 py-1">
-                    Einführungspreis
-                </span>
-
-                <h2 class="text-xl font-bold text-white mb-2 mt-2">Pro</h2>
+                <h2 class="text-xl font-bold text-white mb-2">Pro</h2>
                 <p class="text-sm text-slate-400 mb-6">
                     Für alle, die regelmäßig mit KI arbeiten und ihre besten Prompts dauerhaft organisieren möchten.
                 </p>
@@ -251,11 +228,9 @@
                     </button>
                 </div>
 
-                <p id="pricing-intro-hint" class="text-slate-500 text-xs mb-4"></p>
-
                 <a id="pricing-pro-cta" href="/app?intent=checkout&interval=year"
                     class="ui-btn ui-btn-primary w-full mb-6">
-                    Einführungspreis sichern
+                    Pro freischalten
                 </a>
 
                 <ul class="space-y-3 text-sm flex-1">
@@ -378,30 +353,6 @@
                 <div class="rounded-lg border border-navy-border bg-navy-sidebar overflow-hidden">
                     <button type="button" class="pricing-faq-toggle w-full flex items-center justify-between p-4 text-left"
                         onclick="togglePricingFaq(this)">
-                        <span class="text-slate-200 font-medium">Was bedeutet Einführungspreis?</span>
-                        <i class="fa-solid fa-chevron-down text-xs text-slate-500 transition-transform"></i>
-                    </button>
-                    <div class="pricing-faq-body hidden px-4 pb-4 text-sm text-slate-400" id="faq-intro-price-body">
-                        Der Preis von 3,99 € pro Monat beziehungsweise 39,99 € pro Jahr gilt nur während der
-                        Einführungsphase. Danach kostet Promptomizer Pro für neue Abonnenten 4,99 € pro Monat.
-                    </div>
-                </div>
-
-                <div class="rounded-lg border border-navy-border bg-navy-sidebar overflow-hidden">
-                    <button type="button" class="pricing-faq-toggle w-full flex items-center justify-between p-4 text-left"
-                        onclick="togglePricingFaq(this)">
-                        <span class="text-slate-200 font-medium">Behalte ich meinen Einführungspreis?</span>
-                        <i class="fa-solid fa-chevron-down text-xs text-slate-500 transition-transform"></i>
-                    </button>
-                    <div class="pricing-faq-body hidden px-4 pb-4 text-sm text-slate-400">
-                        Ja. Wenn du während der Einführungsphase abschließt, behältst du deinen Preis, solange dein
-                        Abonnement ohne Unterbrechung aktiv bleibt.
-                    </div>
-                </div>
-
-                <div class="rounded-lg border border-navy-border bg-navy-sidebar overflow-hidden">
-                    <button type="button" class="pricing-faq-toggle w-full flex items-center justify-between p-4 text-left"
-                        onclick="togglePricingFaq(this)">
                         <span class="text-slate-200 font-medium">Was passiert bei einer Kündigung?</span>
                         <i class="fa-solid fa-chevron-down text-xs text-slate-500 transition-transform"></i>
                     </button>
@@ -429,7 +380,7 @@
 
     <footer class="border-t border-navy-border mt-16">
         <div class="max-w-5xl mx-auto px-6 py-8 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-slate-600">
-            <span>&copy; 2026 Promptomizer</span>
+            <span>&copy; 2027 Promptomizer</span>
             <div class="flex flex-wrap items-center justify-center gap-4">
                 <a href="/app" class="hover:text-slate-400">Zur App</a>
                 <a href="/chrome-extension" class="hover:text-slate-400">Chrome-Erweiterung</a>
@@ -477,36 +428,6 @@
             body.classList.toggle('hidden', isOpen);
             icon.classList.toggle('rotate-180', !isOpen);
         }
-
-        // --- Einführungspreis-Datum (zentral in intro-price.js) ---
-        document.addEventListener('DOMContentLoaded', () => {
-            if (typeof INTRO_PRICE_END_DATE_DISPLAY === 'undefined') return;
-
-            const earlyUserHint = document.getElementById('pricing-early-user-hint');
-            if (earlyUserHint) {
-                earlyUserHint.textContent =
-                    `Frühe Nutzer, die bis zum ${INTRO_PRICE_END_DATE_DISPLAY} abschließen, behalten ihren ` +
-                    'Einführungspreis, solange ihr Abonnement aktiv bleibt – und sichern sich den Founder-Badge.';
-            }
-
-            const introHint = document.getElementById('pricing-intro-hint');
-            if (introHint) {
-                introHint.innerHTML =
-                    `Einführungspreis gültig bis ${INTRO_PRICE_END_DATE_DISPLAY}.<br>` +
-                    'Danach kostet Promptomizer Pro für Neukunden 4,99 € pro Monat.<br>' +
-                    'Wer während der Einführungsphase abschließt, behält den Preis von 3,99 € pro Monat ' +
-                    'beziehungsweise 39,99 € pro Jahr, solange das Abonnement ohne Unterbrechung aktiv bleibt – ' +
-                    'inklusive Founder-Badge.';
-            }
-
-            const faqIntroBody = document.getElementById('faq-intro-price-body');
-            if (faqIntroBody) {
-                faqIntroBody.textContent =
-                    `Der Preis von 3,99 € pro Monat beziehungsweise 39,99 € pro Jahr gilt nur während der ` +
-                    `Einführungsphase (bis ${INTRO_PRICE_END_DATE_DISPLAY}). Danach kostet Promptomizer Pro für ` +
-                    'neue Abonnenten 4,99 € pro Monat.';
-            }
-        });
     </script>
 </body>
 

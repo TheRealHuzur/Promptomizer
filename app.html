@@ -69,8 +69,6 @@
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
     <link rel="manifest" href="/manifest.json">
 
-    <!-- Zentrales Enddatum des Pro-Einführungspreises, auch von preise.html genutzt -->
-    <script src="intro-price.js" data-cookieconsent="ignore"></script>
 
     <!-- Driver.js (lokal, Version 1.4.0) -->
     <script src="vendor/driverjs/driver.js.iife.js"
@@ -1411,9 +1409,6 @@
                 </button>
             </div>
 
-            <!-- Founder-Hinweis: Text wird per JS mit INTRO_PRICE_END_DATE_DISPLAY befüllt (siehe intro-price.js) -->
-            <p id="upgrade-founder-hint" class="text-slate-500 text-xs mb-4"></p>
-
             <!-- Dezenter Hinweis auf die Pricing-Seite -->
             <a href="/preise"
                 aria-label="Pricing-Seite öffnen: Preise und Funktionen vergleichen"
@@ -1424,7 +1419,7 @@
             <!-- CTA -->
             <button id="btn-upgrade-cta" onclick="handleUpgradeCTA()"
                 class="w-full ui-btn ui-btn-primary mb-3">
-                Einführungspreis sichern
+                Pro freischalten
             </button>
 
             <!-- Schließen -->
@@ -2311,13 +2306,6 @@
             renderSnippetsAccordion();
             initFreeEditor();
 
-            const founderHint = document.getElementById('upgrade-founder-hint');
-            if (founderHint && typeof INTRO_PRICE_END_DATE_DISPLAY !== 'undefined') {
-                founderHint.textContent =
-                    `Einführungspreis bis zum ${INTRO_PRICE_END_DATE_DISPLAY}. ` +
-                    'Der Preis bleibt erhalten, solange dein Abo ohne Unterbrechung aktiv bleibt. ' +
-                    'Dazu sicherst du dir den Founder-Badge.';
-            }
             document.addEventListener('visibilitychange', () => {
                 if (document.visibilityState === 'visible') safeRefreshSidebar();
             });
@@ -3880,7 +3868,9 @@
             const activeName = document.getElementById('konto-active-badge-name');
             if (!section || !grid || !activeName) return;
 
-            if (!window.currentUser || accountBadgesCache.length === 0) {
+            // Der Founder-Badge ist nicht mehr freischaltbar: nur noch zeigen, wer ihn verdient hat
+            const visibleBadges = accountBadgesCache.filter(badge => badge.earned || badge.code !== 'founder');
+            if (!window.currentUser || visibleBadges.length === 0) {
                 section.classList.add('hidden');
                 grid.innerHTML = '';
                 renderProfileAvatar(document.getElementById('konto-profile-avatar'), null);
@@ -3898,7 +3888,7 @@
                 </button>`
             ];
 
-            accountBadgesCache.forEach(badge => {
+            visibleBadges.forEach(badge => {
                 const selected = selectedCode === badge.code;
                 const icon = isSafeBadgeAssetPath(badge.icon_path)
                     ? `<img src="${escapeHtml(badge.icon_path)}" alt="" class="w-12 h-12 rounded-lg object-cover flex-shrink-0">`
@@ -7586,7 +7576,7 @@
             }
         }
         let selectedUpgradeInterval = 'year';
-        let currentUpgradeCta = 'Einführungspreis sichern';
+        let currentUpgradeCta = 'Pro freischalten';
 
         function selectUpgradeInterval(interval) {
             selectedUpgradeInterval = interval === 'month' ? 'month' : 'year';
@@ -7642,7 +7632,7 @@
             default: {
                 headline: 'Promptomizer Pro freischalten',
                 subline: 'Steige auf <strong class="text-white">Promptomizer Pro</strong> um — für unbegrenzte Prompts, Kategorien und Bausteine.',
-                cta: 'Einführungspreis sichern'
+                cta: 'Pro freischalten'
             }
         };
 

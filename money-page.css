@@ -781,17 +781,6 @@ details[open] .mp-vt::after {
     margin: 0;
 }
 
-.mp-badge {
-    padding: .25rem .6rem;
-    border: 1px solid rgba(56, 189, 248, .45);
-    border-radius: 999px;
-    background: rgba(14, 165, 233, .07);
-    color: #7dd3fc;
-    font-size: .68rem;
-    font-weight: 750;
-    letter-spacing: .04em;
-}
-
 .mp-price {
     margin-top: 1.15rem;
     color: #fff;
@@ -853,16 +842,8 @@ details[open] .mp-vt::after {
     font-size: .8rem;
 }
 
-.mp-price-note {
-    margin: 2rem 0 0;
-    max-width: 38rem;
-    color: #94a3b8;
-    font-size: .8125rem;
-    line-height: 1.7;
-}
-
 .mp-price-more {
-    margin: 1.25rem 0 0;
+    margin: 2rem 0 0;
     max-width: 38rem;
     color: #94a3b8;
     font-size: .9rem;
