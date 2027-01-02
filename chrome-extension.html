@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="de" class="dark antialiased">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Promptomizer für Chrome: Prompts in der Seitenleiste</title>
+  <meta name="description" content="Deine Prompt-Bibliothek als Seitenleiste in Chrome: Prompts und Bausteine neben ChatGPT, Claude oder Gemini suchen, kopieren und bearbeiten.">
+  <meta name="theme-color" content="#020617"><link rel="canonical" href="https://www.promptomizer.de/chrome-extension">
+  <meta property="og:type" content="website"><meta property="og:site_name" content="Promptomizer"><meta property="og:locale" content="de_DE">
+  <meta property="og:url" content="https://www.promptomizer.de/chrome-extension"><meta property="og:title" content="Promptomizer für Chrome: Prompts in der Seitenleiste">
+  <meta property="og:description" content="Deine Prompt-Bibliothek als Seitenleiste in Chrome: Prompts und Bausteine neben ChatGPT, Claude oder Gemini suchen, kopieren und bearbeiten."><meta property="og:image" content="https://www.promptomizer.de/assets/og-image.png">
+  <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Promptomizer für Chrome: Prompts in der Seitenleiste"><meta name="twitter:description" content="Deine Prompt-Bibliothek als Seitenleiste in Chrome: Prompts und Bausteine neben ChatGPT, Claude oder Gemini suchen, kopieren und bearbeiten."><meta name="twitter:image" content="https://www.promptomizer.de/assets/og-image.png">
+  <link rel="icon" href="/favicon.ico"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="manifest" href="/manifest.json">
+  <link rel="stylesheet" href="/vendor/tailwind/tailwind.css"><link rel="stylesheet" href="/vendor/fontawesome/css/all.min.css"><link rel="stylesheet" href="/vendor/fonts/inter/inter.css"><link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/money-page.css">
+  <script type="application/ld+json">
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Promptomizer",
+       "item": "https://www.promptomizer.de/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Chrome-Erweiterung",
+       "item": "https://www.promptomizer.de/chrome-extension"
+      }
+     ]
+    },
+    {
+     "@type": "SoftwareApplication",
+     "name": "Promptomizer für Chrome",
+     "url": "https://www.promptomizer.de/chrome-extension",
+     "installUrl": "https://chromewebstore.google.com/detail/omeecepdhgklmakffbbllbmfjejkjknl",
+     "applicationCategory": "BrowserApplication",
+     "operatingSystem": "Chrome",
+     "description": "Promptomizer für Chrome ist eine kostenlose Browser-Erweiterung, die deine Prompt-Bibliothek als Seitenleiste anzeigt. Du arbeitest in ChatGPT, Claude, Gemini oder Copilot, deine Prompts stehen daneben.",
+     "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "EUR"
+     }
+    },
+    {
+     "@type": "FAQPage",
+     "mainEntity": [
+      {
+       "@type": "Question",
+       "name": "Was kostet die Chrome-Extension?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Die Erweiterung ist kostenlos. Mit einem kostenlosen Konto speicherst du bis zu zehn Prompts und Bausteine zusammen. Mit Pro entfällt diese Grenze."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Fügt die Erweiterung Prompts automatisch in ChatGPT oder Claude ein?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nein. Sie kopiert den Prompt in die Zwischenablage, eingefügt wird von dir. Deshalb braucht sie keinen Zugriff auf die Seiten, auf denen du arbeitest."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Funktioniert sie auch auf dem Smartphone?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nein, die Erweiterung läuft in Chrome am Computer. Auf dem Smartphone nutzt du Promptomizer direkt im Browser."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Kann ich das Tastenkürzel ändern?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ja, in Chrome unter chrome://extensions/shortcuts."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Kann ich in der Seitenleiste auch löschen?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nein, löschen kannst du nur in der Web-App. So verschwindet neben dem Chat nichts aus Versehen."
+       }
+      }
+     ]
+    }
+   ]
+  }
+  </script>
+  <!-- FAQPage dient der Extrahierbarkeit; ein Google-Rich-Result wird nicht erwartet. -->
+  <script defer src="https://cloud.umami.is/script.js" data-website-id="5196fd86-1829-472f-8cf3-c31d420aea9c" data-exclude-hash="true"></script>
+</head>
+<body>
+
+<header class="mp-header">
+<div class="mp-sec mp-header-row">
+<a href="/app" class="mp-brand" aria-label="Promptomizer App"><span>Prompt</span><span class="mp-sky">omizer</span></a>
+<button type="button" class="mp-menu-btn" id="mp-menu-btn" aria-label="Menü öffnen" aria-controls="mp-main-nav" aria-expanded="false"><i class="fa-solid fa-bars" aria-hidden="true"></i></button>
+<nav class="mp-nav" id="mp-main-nav" aria-label="Hauptnavigation">
+<a href="#funktionen">Funktionen</a>
+<a href="#start">Installieren</a>
+<a href="#datenschutz">Datenschutz</a>
+<a href="#fragen">Fragen</a>
+<a href="/app?intent=register" class="ui-btn ui-btn-primary">Kostenlos starten</a>
+</nav>
+</div>
+</header>
+
+<main>
+
+<section class="mp-sec mp-hero mp-hero-split">
+<div>
+<h1 class="mp-h mp-h1">Deine Prompts. <span class="mp-sky mp-sky-block">Direkt neben jedem KI-Tool.</span></h1>
+<p class="mp-lead mp-w36 mp-mt-25">Promptomizer für Chrome ist eine kostenlose Browser-Erweiterung, die deine Prompt-Bibliothek als Seitenleiste anzeigt. Du arbeitest in ChatGPT, Claude, Gemini oder Copilot, deine Prompts stehen daneben.</p>
+<div class="mp-cta-row"><a href="https://chromewebstore.google.com/detail/omeecepdhgklmakffbbllbmfjejkjknl" target="_blank" rel="noopener" class="ui-btn ui-btn-primary mp-btn" aria-label="Im Chrome Web Store öffnen (neuer Tab)">Im Chrome Web Store öffnen</a></div>
+<p class="mp-cta-note mp-w36">Für Chrome am Computer. Du brauchst ein Promptomizer-Konto, auch das gibt es kostenlos.</p>
+</div>
+<div class="mp-panel"><picture><source srcset="/assets/chrome-seitenleiste-bibliothek.webp" type="image/webp"><img src="/assets/chrome-seitenleiste-bibliothek.png" width="475" height="700" alt="Promptomizer-Seitenleiste mit Suche, Favoriten und zuletzt verwendeten Prompts" decoding="async" fetchpriority="high"></picture></div>
+</section>
+
+<div class="mp-sec"><hr class="mp-rule"></div>
+
+<section class="mp-sec mp-section">
+<h2 class="mp-h mp-h2 mp-w40">Schluss mit dem <span class="mp-sky mp-nowrap">Tab-Pingpong</span></h2>
+<p class="mp-lead mp-w38 mp-mt-175">Der gute Prompt liegt in einem Tab, die KI wartet im nächsten. Also wechseln, suchen, kopieren, zurückwechseln. Beim dritten Mal tippst du ihn aus dem Kopf und wunderst dich über das Ergebnis. Die Seitenleiste bleibt offen, auch wenn du den Tab wechselst. Ein Klick kopiert den Prompt, du fügst ihn ein.</p>
+</section>
+
+<section id="funktionen" class="mp-sec mp-section">
+<h2 class="mp-h mp-h2 mp-w40">Das kannst du <span class="mp-sky mp-sky-block">in der Seitenleiste</span></h2>
+<div class="mp-cards mp-cards-3 mp-mt-35">
+<article class="mp-card mp-card-static mp-card-pad-15">
+<i class="fa-solid fa-magnifying-glass mp-card-icon" aria-hidden="true"></i>
+<h3>Finden</h3>
+<p class="mp-card-text">Suche in Prompts und Bausteinen. Favoriten und zuletzt Verwendetes stehen oben.</p>
+</article>
+<article class="mp-card mp-card-static mp-card-pad-15">
+<i class="fa-regular fa-copy mp-card-icon" aria-hidden="true"></i>
+<h3>Kopieren</h3>
+<p class="mp-card-text">Ein Klick oder Enter genügt. Offene Platzhalter werden gezählt, damit keiner leer bleibt.</p>
+</article>
+<article class="mp-card mp-card-static mp-card-pad-15">
+<i class="fa-solid fa-pen mp-card-icon" aria-hidden="true"></i>
+<h3>Bearbeiten</h3>
+<p class="mp-card-text">Prompt ändern und als neue Fassung speichern. Frühere Fassungen bleiben erhalten, mit Pro kannst du sie ansehen und wiederherstellen.</p>
+</article>
+<article class="mp-card mp-card-static mp-card-pad-15">
+<i class="fa-solid fa-plus mp-card-icon" aria-hidden="true"></i>
+<h3>Anlegen</h3>
+<p class="mp-card-text">Neue Prompts frei oder strukturiert speichern, dort, wo sie gerade entstanden sind.</p>
+</article>
+<article class="mp-card mp-card-static mp-card-pad-15">
+<i class="fa-solid fa-cube mp-card-icon" aria-hidden="true"></i>
+<h3>Bausteine</h3>
+<p class="mp-card-text">Wiederkehrende Textteile anlegen, bearbeiten und kopieren.</p>
+</article>
+<article class="mp-card mp-card-static mp-card-pad-15">
+<i class="fa-solid fa-layer-group mp-card-icon" aria-hidden="true"></i>
+<h3>Kollektionen</h3>
+<p class="mp-card-text">Fertige Prompts ansehen und in deine Bibliothek übernehmen.</p>
+</article>
+</div>
+<div class="mp-panels mp-mt-35">
+<div class="mp-panel"><picture><source srcset="/assets/chrome-seitenleiste-bearbeiten.webp" type="image/webp"><img src="/assets/chrome-seitenleiste-bearbeiten.png" width="475" height="700" alt="Prompt in der Seitenleiste bearbeiten: Felder für Rolle, Kontext und Aufgabe, darunter Kopieren und Speichern" loading="lazy" decoding="async"></picture></div>
+<div class="mp-panel"><picture><source srcset="/assets/chrome-seitenleiste-kollektionen.webp" type="image/webp"><img src="/assets/chrome-seitenleiste-kollektionen.png" width="475" height="700" alt="Prompt „Customer Journey Map“ aus der Kollektion Service Design mit hervorgehobenen Platzhaltern" loading="lazy" decoding="async"></picture></div>
+</div>
+</section>
+
+<section id="start" class="mp-sec mp-section">
+<h2 class="mp-h mp-h2 mp-w40">In drei Schritten <span class="mp-sky">startklar</span></h2>
+<div class="mp-3 mp-steps mp-mt-35" role="list">
+<div role="listitem"><span class="mp-step-num">1</span><p>Erweiterung im Chrome Web Store hinzufügen.</p></div>
+<div role="listitem"><span class="mp-step-num">2</span><p>Seitenleiste öffnen: auf das Promptomizer-Symbol klicken oder Strg+Umschalt+K drücken, am Mac Cmd+Umschalt+K.</p></div>
+<div role="listitem"><span class="mp-step-num">3</span><p>Mit Google oder mit E-Mail und Passwort anmelden. Deine Bibliothek ist sofort da.</p></div>
+</div>
+</section>
+
+<section id="datenschutz" class="mp-sec mp-section">
+<h2 class="mp-h mp-h2 mp-w40">Sie liest <span class="mp-sky">nicht mit</span></h2>
+<p class="mp-lead mp-w38 mp-mt-175">Die Erweiterung hat keinen Zugriff auf die Seiten, die du besuchst. Sie liest keine Chats und fügt nichts automatisch ein. Analyse- und Trackingdienste sind in der Erweiterung nicht eingebaut. Deine Prompts liegen auf Servern in Deutschland, und es ist kein KI-Modell eingebunden, dem sie übergeben werden.</p>
+<a class="mp-textlink" href="/datenschutz">Datenschutzerklärung</a>
+</section>
+
+<section id="fragen" class="mp-sec mp-faq-section">
+<h2 class="mp-h mp-h2">Häufige <span class="mp-sky">Fragen</span></h2>
+<div class="mp-w44">
+<details><summary class="mp-q">Was kostet die Chrome-Extension?</summary><p class="mp-a">Die Erweiterung ist kostenlos. Mit einem kostenlosen Konto speicherst du bis zu zehn Prompts und Bausteine zusammen. <a class="mp-inlink" href="/preise">Mit Pro entfällt diese Grenze.</a></p></details>
+<hr class="mp-rule">
+<details><summary class="mp-q">Fügt die Erweiterung Prompts automatisch in ChatGPT oder Claude ein?</summary><p class="mp-a">Nein. Sie kopiert den Prompt in die Zwischenablage, eingefügt wird von dir. Deshalb braucht sie keinen Zugriff auf die Seiten, auf denen du arbeitest.</p></details>
+<hr class="mp-rule">
+<details><summary class="mp-q">Funktioniert sie auch auf dem Smartphone?</summary><p class="mp-a">Nein, die Erweiterung läuft in Chrome am Computer. Auf dem Smartphone nutzt du Promptomizer direkt im Browser.</p></details>
+<hr class="mp-rule">
+<details><summary class="mp-q">Kann ich das Tastenkürzel ändern?</summary><p class="mp-a">Ja, in Chrome unter <span class="mp-nowrap">chrome://extensions/shortcuts</span>.</p></details>
+<hr class="mp-rule">
+<details><summary class="mp-q">Kann ich in der Seitenleiste auch löschen?</summary><p class="mp-a">Nein, löschen kannst du nur in der Web-App. So verschwindet neben dem Chat nichts aus Versehen.</p></details>
+</div>
+</section>
+
+<section class="mp-sec mp-final">
+<hr class="mp-rule">
+<h2 class="mp-h mp-h2-cta-sm mp-w46">Hol dir deine Prompts <span class="mp-sky">an die Seite.</span></h2>
+<div class="mp-cta-row"><a href="https://chromewebstore.google.com/detail/omeecepdhgklmakffbbllbmfjejkjknl" target="_blank" rel="noopener" class="ui-btn ui-btn-primary mp-btn" aria-label="Im Chrome Web Store öffnen (neuer Tab)">Im Chrome Web Store öffnen</a></div>
+<a class="mp-textlink" href="/app?intent=register">Noch kein Konto? Kostenlos starten</a>
+</section>
+
+</main>
+
+<footer class="mp-footer">
+<div class="mp-sec mp-footer-row">
+<span class="mp-footer-copy">&copy; 2026 Promptomizer</span>
+<nav class="mp-nav" aria-label="Fußzeile"><a href="/preise">Preise</a><a href="/chrome-extension">Chrome-Erweiterung</a><a href="/app">Zur App</a><a href="/impressum">Impressum</a><a href="/datenschutz">Datenschutz</a><a href="/agb">AGB</a></nav>
+</div>
+</footer>
+
+<script>
+(function () {
+    // Mobiles Menü: Nav ein-/ausklappen, nach Klick auf einen Anker wieder schließen
+    var btn = document.getElementById('mp-menu-btn');
+    var nav = document.getElementById('mp-main-nav');
+    if (btn && nav) {
+        var setOpen = function (open) {
+            nav.classList.toggle('is-open', open);
+            btn.setAttribute('aria-expanded', String(open));
+            btn.setAttribute('aria-label', open ? 'Menü schließen' : 'Menü öffnen');
+            btn.querySelector('i').className = open ? 'fa-solid fa-xmark' : 'fa-solid fa-bars';
+        };
+        btn.addEventListener('click', function () { setOpen(!nav.classList.contains('is-open')); });
+        nav.addEventListener('click', function (e) { if (e.target.closest('a')) setOpen(false); });
+    }
+})();
+</script>
+</body></html>

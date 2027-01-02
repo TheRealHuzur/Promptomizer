@@ -1,7 +1,7 @@
 /*
     Gemeinsames Stylesheet der öffentlichen Money-Pages (index.html,
     prompt-bibliothek.html, prompt-erstellen.html, prompt-vorlagen.html,
-    prompt-vorlagen/verwaltung.html).
+    prompt-vorlagen/verwaltung.html, chrome-extension.html).
     Die Design-Bundles (MoneyPage.dc.html, PromptBibliothek.dc.html,
     PromptErstellen.dc.html, PromptVorlagen.dc.html + README) werden damit 1:1 umgesetzt, ohne neue
     Tailwind-Utilities zu erzeugen (tailwind.css ist gepurged und versioniert,
@@ -261,7 +261,7 @@ a {
 
 .mp-shot-url {
     margin-left: .75rem;
-    color: #64748b;
+    color: #94a3b8;
     font-family: 'JetBrains Mono', 'Fira Code', monospace;
     font-size: .7rem;
 }
@@ -815,7 +815,7 @@ details[open] .mp-vt::after {
 
 .mp-fine {
     margin: .45rem 0 0;
-    color: #64748b;
+    color: #94a3b8;
     font-size: .78rem;
 }
 
@@ -856,7 +856,7 @@ details[open] .mp-vt::after {
 .mp-price-note {
     margin: 2rem 0 0;
     max-width: 38rem;
-    color: #64748b;
+    color: #94a3b8;
     font-size: .8125rem;
     line-height: 1.7;
 }
@@ -942,7 +942,7 @@ details[open] .mp-q::after {
 }
 
 .mp-footer-copy {
-    color: #64748b;
+    color: #94a3b8;
     font-size: .75rem;
 }
 
@@ -1466,5 +1466,66 @@ details[open] .mp-q::after {
 
     .mp-btn-outline {
         min-height: 2.75rem;
+    }
+}
+
+/* ---------- Chrome-Erweiterung (chrome-extension.html) ----------
+   Hero mit hochkantem Seitenleisten-Bild neben dem Text, zwei weitere Bilder
+   nebeneinander. Die Bilder sind 475 px breit und werden nie vergrößert. */
+
+.mp-hero-split {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 23.75rem);
+    align-items: center;
+    gap: 4rem;
+}
+
+.mp-panel {
+    overflow: hidden;
+    max-width: 23.75rem;
+    border: 1px solid #1e293b;
+    border-radius: .95rem;
+    background: #020617;
+}
+
+.mp-panel img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.mp-panels {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 23.75rem));
+    gap: 2rem;
+}
+
+.mp-cta-note {
+    margin: 1rem 0 0;
+    color: #94a3b8;
+    font-size: .8125rem;
+    line-height: 1.7;
+    text-wrap: balance;
+}
+
+.mp-steps p {
+    margin-top: 1rem;
+}
+
+.mp-nowrap {
+    white-space: nowrap;
+}
+
+@media (max-width: 900px) {
+    .mp-hero-split {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 3.5rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .mp-panels {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 1.5rem;
     }
 }

@@ -21,6 +21,7 @@ INDEXABLE_PAGES = [
     "prompt-bibliothek.html",
     "prompt-erstellen.html",
     "prompt-vorlagen.html",
+    "chrome-extension.html",
     "prompt-vorlagen/buero.html",
     "prompt-vorlagen/verwaltung.html",
     "prompt-vorlagen/marketing.html",

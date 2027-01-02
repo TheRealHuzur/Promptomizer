@@ -1016,6 +1016,11 @@ body.sidebar-collapsed #sidebar-left .sidebar-user-text {
         flex-wrap: wrap;
     }
 
+    /* Die Erweiterung läuft nur in Chrome am Computer */
+    #settings-nav-extension {
+        display: none;
+    }
+
     #snippet-item-menu,
     #prompt-item-menu,
     #manage-category-menu,
